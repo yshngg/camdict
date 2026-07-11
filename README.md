@@ -1,6 +1,6 @@
 # camdict
 
-Scrapes [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english-chinese-simplified) for English-to-Chinese-Simplified translations, pronunciations, and example sentences.
+Fetches [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english-chinese-simplified) English-to-Chinese-Simplified translations, pronunciations, and example sentences.
 
 ## Usage
 
@@ -16,7 +16,17 @@ cat words.txt | ./camdict
 
 # Pretty-printed JSON instead of JSONL
 ./camdict -format json hello world
+
+# Verbose logging (progress, errors, timing)
+./camdict -v hello world
 ```
+
+## Flags
+
+| Flag | Default | Description |
+|------|---------|-------------|
+| `-v` | `false` | Enable verbose logging (progress, skips, timing) |
+| `-format` | `jsonl` | Output format — `json` or `jsonl` |
 
 ## Output Formats
 
